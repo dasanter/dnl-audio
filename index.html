@@ -54,7 +54,7 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;heigh
 <main id="inizio"><section class="hero">
 <div class="ht"><div class="in"><h1>Il Raspberry Pi diventa il lettore del tuo impianto hi-fi</h1>
 <div><p>DNL-Audio suona la musica del NAS, i CD e lo streaming. Si comanda dal telefono, dal PC o da un monitor touch da 7 pollici.</p>
-<div class="btns"><a class="btn" href="https://github.com/dasanter/dnl-audio/releases/latest">Scarica DNL-Audio</a><a class="btn l" href="#installa">Come si installa</a></div></div></div></div>
+<div class="btns"><a class="btn" href="#scarica">Scarica</a><a class="btn l" href="#installa">Come si installa</a></div></div></div></div>
 <div class="stage"><div class="f"><b class="pie" style="left:6%"></b><b class="pie" style="right:6%"></b><div class="fp">
 <i class="vite" style="left:1.6%;top:8%"></i><i class="vite" style="right:1.6%;top:8%"></i><i class="vite" style="left:1.6%;bottom:8%"></i><i class="vite" style="right:1.6%;bottom:8%"></i>
 <i class="pw"></i><i class="ir"></i><div class="dsp"><img src="img/vu.webp" width="1280" height="750" alt="Schermata del display di DNL-Audio: copertina, titolo, comandi e VU meter"></div>
@@ -134,8 +134,13 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;heigh
 .box .btn{background:var(--ambra);color:var(--ink);width:100%;justify-content:center;margin-top:18px}.warn{margin-top:20px;font-weight:500}@media(max-width:860px){.ins{grid-template-columns:1fr}}
 </style>
 <section class="b carta" id="installa"><div class="in"><h2>Pronto in circa 20 minuti</h2><p class="lead">Non servono comandi né terminale: si scrive una scheda SD e si finisce dal telefono.</p>
+<style>.dl{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}.dl a{display:flex;align-items:center;gap:20px;padding:24px 26px;border-radius:8px;text-decoration:none;background:var(--ambra);color:var(--ink)}.dl a+a{background:var(--ink);color:var(--carta)}.dl a:hover{filter:brightness(1.07)}
+.dl svg{flex:none;width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.dl b{display:block;font:500 24px/1.2 Jost,sans-serif}.dl span span{display:block;font-size:15px;margin-top:3px}@media(max-width:700px){.dl{grid-template-columns:1fr}}</style>
+<div class="dl" id="scarica"><a id="dimg" href="https://github.com/dasanter/dnl-audio/releases/latest"><svg viewBox="0 0 48 48"><path d="M12 5h17l8 8v30H12zM18 5v9M23 5v9M28 5v9M24.500 22v13M18.500 29.500l6 6 6-6"/></svg><span><b>Scarica il software</b><span>Per il Raspberry Pi, da scrivere sulla scheda SD</span><span data-v></span></span></a>
+<a id="dapk" href="https://github.com/dasanter/dnl-audio/releases/latest"><svg viewBox="0 0 48 48"><rect x="13" y="4" width="22" height="40" rx="4"/><path d="M24 13v14M18 21.500l6 6 6-6M21 38h6"/></svg><span><b>Scarica l'app Android</b><span>File APK da aprire sul telefono. Su iPhone non serve</span><span data-v></span></span></a></div>
+<p class="nota" style="color:inherit;margin-top:14px">Tutti i file e le novità sono nella <a href="https://github.com/dasanter/dnl-audio/releases">pagina delle versioni</a>.</p>
 <div class="ins"><div><ol>
-<li><h3>Scarica l'immagine</h3><p>È il file <code>DNL-Audio-….img.xz</code> nella pagina dell'ultima versione.</p></li>
+<li><h3>Scarica il software</h3><p>È l'immagine per la scheda SD, il file <code>DNL-Audio-….img.xz</code>. Non va decompresso.</p></li>
 <li><h3>Scrivila sulla scheda</h3><p>Con Raspberry Pi Imager, scegliendo l'immagine personalizzata e lasciando attiva la verifica. La scheda viene cancellata.</p></li>
 <li><h3>Accendi il Raspberry</h3><p>Collega prima l'eventuale monitor, poi aspetta 2-3 minuti.</p></li>
 <li><h3>Collega il telefono</h3><p>Entra nella rete <code>DNL-Audio-Setup</code>: la pagina si apre da sola. Se non si apre, vai su <code>http://10.42.0.1</code></p></li>
@@ -143,7 +148,7 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;heigh
 <li><h3>Torna sul Wi-Fi di casa</h3><p>Apri <code>http://dsaudio.local</code> e premi Continua.</p></li></ol>
 <p class="warn">Il lettore si riavvia da solo due volte. Non spegnerlo finché l'app segnala l'installazione in corso.</p></div>
 <div class="box"><h3>Cosa serve</h3><ul><li>Raspberry Pi 4. L'immagine è predisposta anche per Pi 5 e 3B+, non ancora provati</li><li>Alimentatore originale del Raspberry</li><li>Scheda SD di marca, almeno 16 GB</li><li>Un DAC, USB o montato sul Raspberry</li><li>Internet durante l'installazione</li></ul>
-<a class="btn" href="https://github.com/dasanter/dnl-audio/releases/latest">Scarica l'ultima versione</a><p class="nota" style="margin-top:14px">Nella stessa pagina trovi l'app Android. Gli aggiornamenti firmati si installano dalle impostazioni e si può tornare alla versione precedente.</p></div></div></div></section>
+<p class="nota" style="margin-top:18px">Gli aggiornamenti firmati si installano dalle impostazioni e si può tornare alla versione precedente.</p></div></div></div></section>
 
 <style>.sos{display:grid;grid-template-columns:1fr 1fr;gap:40px 80px}.sos .btn[aria-disabled]{opacity:.62;cursor:default;filter:none}footer{background:#160b06;padding:30px max(5vw,18px);font-size:15px;color:var(--muted)}footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}footer a{display:inline-block;padding:6px 0;margin-right:20px}@media(max-width:760px){.sos{grid-template-columns:1fr}}</style>
 <section class="b ambra" id="sostieni"><div class="in sos">
@@ -154,6 +159,14 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;heigh
 <footer><div class="in"><span>© 2026 Daniele Santerini. Licenza PolyForm Noncommercial 1.0.0</span><span><a href="https://github.com/dasanter/dnl-audio">GitHub</a><a href="https://github.com/dasanter/dnl-audio/blob/main/LICENZE-TERZI.md">Programmi di altri autori</a></span></div>
 <div class="in" style="margin-top:10px;font-size:13px">Spotify, AirPlay, Raspberry Pi e gli altri nomi citati sono marchi dei rispettivi titolari. DNL-Audio è un progetto indipendente.</div></footer>
 <script>{
+// Pulsanti di download: cercano da soli l'ultima versione che contiene il file.
+// Se GitHub non risponde, restano i collegamenti alla pagina dell'ultima versione.
+fetch('https://api.github.com/repos/dasanter/dnl-audio/releases?per_page=20').then(r=>r.ok?r.json():[]).then(v=>{
+v=v.filter(x=>!x.draft&&!x.prerelease);
+for(const[id,fine]of[['dimg','.img.xz'],['dapk','.apk']])for(const x of v){const f=x.assets.find(a=>a.name.endsWith(fine));if(!f)continue;
+const a=document.getElementById(id);a.href=f.browser_download_url;const mb=f.size/1048576;
+a.querySelector('[data-v]').textContent='Versione '+x.tag_name.replace(/^v/,'')+', '+(mb>=1000?(mb/1024).toFixed(1).replace('.',',')+' GB':mb<10?mb.toFixed(1).replace('.',',')+' MB':Math.round(mb)+' MB');break}
+}).catch(()=>{});
 const g=document.getElementById('gal'),fs=[...g.children];
 const go=d=>{const c=g.scrollLeft+g.clientWidth/2;let i=0,m=1e9;fs.forEach((f,j)=>{const q=Math.abs(f.offsetLeft-g.offsetLeft+f.offsetWidth/2-c);if(q<m){m=q;i=j}});const f=fs[(i+d+fs.length)%fs.length];g.scrollTo({left:f.offsetLeft-g.offsetLeft+f.offsetWidth/2-g.clientWidth/2,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 gp.onclick=()=>go(-1);gn.onclick=()=>go(1);g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(e.key==='ArrowLeft'?-1:1)}});
