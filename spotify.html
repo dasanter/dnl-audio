@@ -33,10 +33,13 @@ function target(search) {
   return 'http://' + host + '/spotify/callback?' + out;
 }
 if (typeof document !== 'undefined') {
-  const t = target(location.search), m = document.getElementById('m');
-  if (!t) m.innerHTML = '<h1>DNL-Audio</h1><p>Apri questa pagina dal lettore: Impostazioni → Spotify → <b>Accedi a Spotify</b>.</p>';
+  const t = target(location.search), m = document.getElementById('m'), en = !/^it/i.test(navigator.language);
+  if (en) document.documentElement.lang = 'en';
+  if (!t) m.innerHTML = en ? '<h1>DNL-Audio</h1><p>Open this page from the player: Settings → Spotify → <b>Sign in to Spotify</b>.</p>'
+    : '<h1>DNL-Audio</h1><p>Apri questa pagina dal lettore: Impostazioni → Spotify → <b>Accedi a Spotify</b>.</p>';
   else {
-    m.innerHTML = '<h1>Ultimo passo</h1><p>Torno al lettore…</p><a class="btn">Torna a DNL-Audio</a><p><small>Non si apre? Controlla di essere sul Wi-Fi di casa e premi il pulsante.</small></p>';
+    m.innerHTML = en ? '<h1>Last step</h1><p>Going back to the player…</p><a class="btn">Back to DNL-Audio</a><p><small>Nothing opens? Check that you are on your home Wi-Fi and press the button.</small></p>'
+      : '<h1>Ultimo passo</h1><p>Torno al lettore…</p><a class="btn">Torna a DNL-Audio</a><p><small>Non si apre? Controlla di essere sul Wi-Fi di casa e premi il pulsante.</small></p>';
     m.querySelector('a').href = t;
     location.replace(t);
   }
