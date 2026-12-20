@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DNL-Audio</title>
+<meta name="claude:search" content="Product site for DNL-Audio, the network music player for Raspberry Pi: sources, sound, screens, Android app, setup, licence and support. English version, in walnut and amber, with a drawn hi-fi front panel and screenshots. Landing page, audio streamer.">
+<meta name="description" content="DNL-Audio turns a Raspberry Pi into a network music player: NAS, CDs, Spotify Connect, AirPlay, Bluetooth, equaliser and 7-inch display.">
+<link rel="alternate" hreflang="it" href="https://dnl-audio.pages.dev/"><link rel="alternate" hreflang="en" href="https://dnl-audio.pages.dev/en"><link rel="icon" href="img/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Jost:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--noce:#24140d;--noce2:#34200f;--ambra:#f0a646;--carta:#f6ead6;--ink:#24140d;--muted:#d3b99b;--rosso:#8e2f1c}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--noce);color:var(--carta);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Jost,Futura,"Century Gothic",sans-serif;font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,52px)}h2{font-size:clamp(32px,4.2vw,46px)}h3{font-size:23px;line-height:1.2}
+p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;height:auto}
+.b{padding:clamp(52px,7vw,96px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+.lead{margin-top:16px;font-size:18px}.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--ambra);color:var(--ink)}
+.btn.l{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.btn:hover{filter:brightness(1.08)}:focus-visible{outline:3px solid var(--carta);outline-offset:3px}
+.carta{background:var(--carta);color:var(--ink)}.ambra{background:var(--ambra);color:var(--ink)}.carta :focus-visible,.ambra :focus-visible{outline-color:var(--rosso)}
+.carta .btn,.ambra .btn{background:var(--ink);color:var(--carta)}.ambra .btn.l,.carta .btn.l{background:none;color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.nota{font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.nav{position:sticky;top:0;z-index:9;background:#160b06;display:flex;align-items:stretch;gap:18px;padding:0 max(3vw,14px)}
+.logo{display:flex;align-items:center;flex:none;padding:7px 0}.logo svg{height:46px;width:49px}
+.sel{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.sel a{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:0 13px;min-height:60px;font:500 15px Jost,sans-serif;text-decoration:none;color:var(--muted)}
+.sel a::after{content:"";width:7px;height:7px;border-radius:50%;background:#4a2f1e}
+.lin{flex:none;align-self:center;display:grid;place-items:center;width:44px;height:44px;border-radius:6px;box-shadow:inset 0 0 0 1.5px #6b4a33;font:500 15px Jost,sans-serif;text-decoration:none;color:var(--carta)}.lin:hover{box-shadow:inset 0 0 0 1.5px var(--ambra)}.sel a:hover{color:var(--carta)}.sel a.on{color:var(--carta)}.sel a.on::after{background:var(--ambra);box-shadow:0 0 9px 2px #f0a64699}
+</style>
+<header class="nav"><a class="logo" href="#inizio" aria-label="DNL-Audio, top of page"><svg xmlns="http://www.w3.org/2000/svg" viewBox="90 80 345 325" aria-hidden="true"><g transform="translate(66.00 66.00) scale(3.8000)"><path d="M26 27 H34 L48 17 V51 L34 41 H26 Z" fill="#f0a646" stroke="#f0a646" stroke-width="3.2" stroke-linejoin="round"/><path d="M54.35 28.05 A8 8 0 0 1 54.35 39.95" fill="none" stroke="#f0a646" stroke-width="4" stroke-linecap="round"/><path d="M59.37 22.48 A15.5 15.5 0 0 1 59.37 45.52" fill="none" stroke="#f0a646" stroke-width="4" stroke-linecap="round"/><path d="M64.39 16.91 A23 23 0 0 1 64.39 51.09" fill="none" stroke="#f0a646" stroke-width="4" stroke-linecap="round"/><path d="M25.485852348993284 86.0H17.045583892617444V62.0H25.56638926174496Q28.272429530201336 62.0 30.422765100671135 62.81342281879195Q32.573100671140935 63.62684563758389 34.07914093959731 65.18120805369128Q35.58518120805368 66.73557046979866 36.382496644295294 68.95838926174497Q37.179812080536905 71.18120805369128 37.179812080536905 73.98389261744967Q37.179812080536905 76.80268456375839 36.382496644295294 79.0255033557047Q35.58518120805368 81.24832214765101 34.071087248322144 82.80268456375839Q32.556993288590604 84.35704697986577 30.390550335570467 85.17852348993289Q28.22410738255033 86.0 25.485852348993284 86.0ZM21.958335570469792 81.76375838926174H25.24424161073825Q28.707328859060397 81.76375838926174 30.495248322147646 79.89530201342282Q32.283167785234895 78.02684563758389 32.283167785234895 73.98389261744967Q32.283167785234895 69.95704697986577 30.503302013422815 68.09664429530201Q28.723436241610734 66.23624161073826 25.27645637583892 66.23624161073826H21.958335570469792ZM42.18791946308725 86.0V62.0H47.66442953020134L55.251006711409396 74.14496644295302Q55.95973154362416 75.32080536912751 56.716778523489936 76.73825503355704Q57.473825503355705 78.15570469798658 58.26308724832215 80.0241610738255Q58.18255033557047 78.848322147651 58.11006711409396 77.648322147651Q58.03758389261745 76.448322147651 57.99731543624161 75.37718120805368Q57.95704697986577 74.30604026845637 57.95704697986577 73.51677852348993V62.0H62.982550335570465V86.0H57.48993288590604L50.59597315436241 74.98255033557047Q49.935570469798655 73.90335570469799 49.37181208053691 72.88859060402685Q48.80805369127517 71.8738255033557 48.220134228187916 70.72214765100671Q47.63221476510067 69.57046979865771 46.89127516778523 68.0724832214765Q47.02013422818792 70.2469798657718 47.116778523489934 72.0751677852349Q47.21342281879195 73.90335570469799 47.21342281879195 74.96644295302013V86.0ZM68.65106040268456 86.0V62.0H73.5638120805369V81.9248322147651H83.92085906040269V86.0Z" fill="#f2f2f2"/></g></svg></a>
+<nav class="sel" aria-label="Sections"><a href="#sorgenti">Sources</a><a href="#suono">Sound</a><a href="#schermate">Screens</a><a href="#casa">App and home</a><a href="#installa">Install</a><a href="#sostieni">Support</a></nav><a class="lin" href="./" hreflang="it" lang="it" aria-label="Versione italiana">IT</a></header>
+
+<style>
+.hero{padding:clamp(40px,5vw,68px) 0 0;background:linear-gradient(#24140d,#3a2113)}
+.ht{padding:0 max(5vw,18px)}.ht .in{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 56px;align-items:end}
+.ht .btns{margin-top:20px}.stage{margin-top:clamp(34px,4.5vw,60px);overflow:hidden;position:relative;padding-bottom:64px}
+.stage::after{content:"";position:absolute;inset:auto 0 0;height:78px;background:repeating-linear-gradient(91deg,#0000 0 46px,#3b1c0c33 46px 49px,#0000 49px 83px,#ffd9a01a 83px 85px),linear-gradient(#a9683a,#7c4421 22%,#673617)}
+.f{position:relative;z-index:1;container-type:inline-size;width:min(1080px,92vw);aspect-ratio:435/132;margin:auto}
+.fp{position:absolute;inset:0;border-radius:.5cqw;background:linear-gradient(#34312f,#1d1b1a 7%,#171514 90%,#0c0b0a);box-shadow:0 1.6cqw 1.6cqw -.4cqw #1a0a03aa,inset 0 .12cqw 0 #ffffff3d}
+.f i{position:absolute;border-radius:50%}.vite{width:1.1cqw;aspect-ratio:1;background:radial-gradient(#0a0908 34%,#55504c 38%,#2b2826)}
+.pw{left:7.2%;top:42%;width:4.2cqw;aspect-ratio:1;background:radial-gradient(circle at 40% 32%,#4b4643,#1f1c1b 66%);box-shadow:0 0 0 .3cqw var(--ambra),0 0 1.8cqw #f0a64688}
+.ir{left:16.4%;top:50%;width:1.1cqw;aspect-ratio:1;background:#3d0f0c}
+.dsp{position:absolute;left:25%;top:12.5%;width:37.4%;padding:.55cqw;background:#000;border-radius:.35cqw;box-shadow:inset 0 0 0 .1cqw #49433f}
+.dsp img{width:100%}.lg{position:absolute;left:68.5%;width:26%;top:27%;text-align:center;font:500 2cqw Jost,sans-serif;letter-spacing:.3em;text-indent:.3em;color:#cfc6bc}
+.slot{position:absolute;left:68.5%;width:26%;top:50%;height:1cqw;border-radius:.5cqw;background:#000;box-shadow:inset 0 .25cqw .3cqw #000,0 .1cqw 0 #55504c}
+.ej{left:95.6%;top:49%;width:1.5cqw;aspect-ratio:1;background:radial-gradient(circle at 40% 30%,#6b6561,#2c2927)}
+.pie{position:absolute;bottom:-1cqw;width:6cqw;height:1.1cqw;background:#0b0908;border-radius:0 0 .4cqw .4cqw}
+.cap{background:#673617;padding:0 max(5vw,18px) 16px}.cap p{margin:auto;max-width:1160px;font-size:14px;color:#f3dcc0}
+@media(max-width:760px){.ht .in{grid-template-columns:1fr}.f{width:172vw;margin-left:-28vw}}
+</style>
+<main id="inizio"><section class="hero">
+<div class="ht"><div class="in"><h1>Turn a Raspberry Pi into the player for your hi-fi</h1>
+<div><p>DNL-Audio plays the music on your NAS, your CDs and your streaming. Control it from your phone, your PC or a 7-inch touchscreen.</p>
+<div class="btns"><a class="btn" href="#scarica">Download</a><a class="btn l" href="#installa">How to install</a></div></div></div></div>
+<div class="stage"><div class="f"><b class="pie" style="left:6%"></b><b class="pie" style="right:6%"></b><div class="fp">
+<i class="vite" style="left:1.6%;top:8%"></i><i class="vite" style="right:1.6%;top:8%"></i><i class="vite" style="left:1.6%;bottom:8%"></i><i class="vite" style="right:1.6%;bottom:8%"></i>
+<i class="pw"></i><i class="ir"></i><div class="dsp"><img src="img/vu.webp" width="1280" height="750" alt="DNL-Audio display: cover art, title, controls and VU meter"></div>
+<div class="lg">DNL AUDIO</div><div class="slot"></div><i class="ej"></i></div></div></div>
+<div class="cap"><p>Drawing of the case we are designing, with a real screen from the software. DNL-Audio also runs without a case or a display.</p></div>
+</section>
+
+<style>
+.src{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:36px}
+.src div{padding:20px 0;border-top:1.5px solid #24140d40}.src p{margin-top:5px}
+.via{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px;background:var(--ink);color:var(--carta);border-radius:8px;overflow:hidden}
+.via div{padding:22px 24px;position:relative}.via div:nth-child(2){background:var(--ambra);color:var(--ink)}
+.via b{display:block;font:500 22px/1.2 Jost,sans-serif}.via span{font-size:15px}
+.via div+div::before{content:"";position:absolute;left:-1px;top:50%;margin-top:-11px;border:11px solid #0000;border-left-color:var(--ink);border-right:0}.via div:nth-child(3)::before{border-left-color:var(--ambra)}.via div:nth-child(4)::before{border-left-color:var(--ambra)}
+@media(max-width:760px){.src,.via{grid-template-columns:1fr}.via div+div::before{left:24px;top:-1px;margin:0;border:11px solid #0000;border-top-color:var(--ink);border-bottom:0}.via div:nth-child(3)::before{border-left-color:#0000;border-top-color:var(--ambra)}.via div:nth-child(4)::before{border-left-color:#0000;border-top-color:var(--ambra)}.via div{padding:26px 24px 20px}}
+</style>
+<section class="b carta" id="sorgenti"><div class="in"><h2>All your music, one player</h2>
+<p class="lead">The files you keep at home, the discs on your shelf and whatever is already playing on your phone.</p>
+<div class="src">
+<div><h3>NAS</h3><p>SMB and NFS shares, browsed by album, artist, folder and playlist. Missing covers are fetched from the internet.</p></div>
+<div><h3>Audio CDs</h3><p>With a USB drive you can play a disc with titles and cover art, or copy it to FLAC on your NAS or a disk.</p></div>
+<div><h3>USB drives and SSDs</h3><p>Reads exFAT, NTFS and ext4. Unplug a drive and the player finds it again when it comes back.</p></div>
+<div><h3>Spotify Connect</h3><p>Pick DNL-Audio in the Spotify app. With a Premium account you can also search and control playback from the player.</p></div>
+<div><h3>AirPlay and UPnP</h3><p>iPhone, iPad, Mac and UPnP apps stream straight to your system.</p></div>
+<div><h3>Bluetooth</h3><p>Guests connect as they would to a speaker, with no codes.</p></div>
+</div>
+<div class="via"><div><b>Source</b><span>NAS, CD, USB, streaming</span></div><div><b>DNL-Audio</b><span>on the Raspberry Pi</span></div><div style="background:#4a2b18"><b>DAC</b><span>USB or fitted on the Raspberry Pi</span></div><div style="background:#4a2b18"><b>Amplifier</b><span>yours, with your speakers</span></div></div>
+</div></section>
+
+<style>
+.due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:40px 80px;align-items:center}
+.tel{border-radius:34px;padding:9px;background:#0d0807;box-shadow:0 0 0 1.5px #6b4a33,0 26px 44px -16px #0009}.tel img{border-radius:26px;width:100%}
+.eqb{display:flex;align-items:flex-end;gap:clamp(3px,.7vw,8px);height:130px;margin:34px 0 8px}.eqb i{flex:1;background:var(--ambra);border-radius:3px 3px 0 0}
+.fx{display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;margin-top:34px}.fx p{margin-top:4px;color:#ead6bb;font-size:16px}
+@media(max-width:860px){.due{grid-template-columns:1fr}.due .tel{max-width:300px;margin:auto}}@media(max-width:520px){.fx{grid-template-columns:1fr}}
+</style>
+<section class="b" id="suono"><div class="in due"><div><h2>Bit-perfect until you say otherwise</h2>
+<p class="lead">With the equaliser off, files from your NAS reach the DAC untouched. Turn it on and you see the curve as you shape it, while the level drops just enough to avoid clipping.</p>
+<div class="fx">
+<div><h3>Equaliser</h3><p>10-band graphic, parametric and ready-made profiles.</p></div>
+<div><h3>Room correction</h3><p>Import filters made with REW, including FIR filters.</p></div>
+<div><h3>Crossfeed</h3><p>Three levels, for more natural headphone listening.</p></div>
+<div><h3>Your choice of DAC</h3><p>USB, or HiFiBerry, InnoMaker, Allo, IQaudio and JustBoom boards.</p></div>
+<div><h3>Volume under control</h3><p>You set the starting and maximum levels.</p></div>
+<div><h3>Uninterrupted playback</h3><p>The next tracks from your NAS are already in memory, so a Wi-Fi slowdown doesn't stop the music.</p></div>
+</div></div><div class="tel"><img src="img/eq.webp" width="640" height="1313" loading="lazy" alt="10-band graphic equaliser in the app"></div></div></section>
+
+<style>
+.gal{display:flex;align-items:center;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px;padding:6px max(5vw,18px,calc((100vw - 1160px)/2)) 20px;scrollbar-color:#24140d #0000}
+.gal figure{flex:none;margin:0;scroll-snap-align:center;max-width:88vw}.gal img{height:clamp(330px,44vw,500px);width:auto;max-width:none;border-radius:14px;box-shadow:0 0 0 7px #120a06}
+.gal .w img{height:auto;width:min(854px,86vw)}.gal figcaption{margin-top:16px;font-weight:500}
+.gh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.gh button{width:50px;height:50px;border:0;border-radius:6px;background:var(--ink);color:var(--ambra);font:26px/1 Jost,sans-serif;cursor:pointer}
+</style>
+<section class="b ambra" id="schermate" style="padding-left:0;padding-right:0"><div style="padding:0 max(5vw,18px)"><div class="in gh"><div><h2>Screens</h2><p class="lead">The real interface, with albums and artists made up for the example. For now the software is in Italian only.</p></div><div><button id="gp" aria-label="Previous">‹</button> <button id="gn" aria-label="Next">›</button></div></div></div>
+<div class="gal" id="gal" tabindex="0" aria-label="Screenshot gallery">
+<figure class="w"><img src="img/spec.webp" width="1280" height="750" alt="Display with spectrum analyser"><figcaption>7" display: spectrum analyser</figcaption></figure>
+<figure><img src="img/now.webp" width="640" height="1313" alt="Now playing page on a phone"><figcaption>Phone: now playing</figcaption></figure>
+<figure><img src="img/lib.webp" width="640" height="1313" alt="Album library on a phone"><figcaption>Phone: library</figcaption></figure>
+<figure class="w"><img src="img/pc.webp" width="1400" height="887" alt="Album library on a PC"><figcaption>PC: library in the browser</figcaption></figure>
+</div></section>
+
+<style>.tre{display:grid;grid-template-columns:repeat(3,1fr);margin-top:38px;border-radius:8px;overflow:hidden}.tre div{padding:30px 28px 34px;background:#4a2b18}.tre div:nth-child(2){background:#5d361d}.tre div:nth-child(3){background:#704222}.tre p{margin-top:10px;color:#f3e2cb}
+.tre svg{display:block;width:64px;height:64px;margin-bottom:20px;fill:none;stroke:var(--ambra);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}@media(max-width:800px){.tre{grid-template-columns:1fr}}</style>
+<section class="b" id="casa"><div class="in"><h2>From the sofa, your PC or your smart home</h2>
+<div class="tre">
+<div><svg viewBox="0 0 48 48"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M14 35h20M21 14l9 6-9 6z"/></svg><h3>Phone and tablet</h3><p>An Android app, installed from its APK file. On iPhone and iPad, open the page in Safari and add it to your Home Screen.</p></div>
+<div><svg viewBox="0 0 48 48"><rect x="4" y="10" width="40" height="26" rx="3"/><path d="M10 29V23M16 29V18M22 29V21M28 29V15M34 29V24M38 29V20M16 42h16"/></svg><h3>7-inch display</h3><p>Optional. Cover art, controls, VU meter or spectrum, plus the full app with an on-screen keyboard. It goes to standby by itself.</p></div>
+<div><svg viewBox="0 0 48 48"><path d="M5 23 24 6l19 17M10 19v23h28V19"/><path d="M18 28a9 9 0 0 1 12 0M14.500 23.500a14 14 0 0 1 19 0"/><circle cx="24" cy="34" r="2"/></svg><h3>Home Assistant</h3><p>The player joins your smart home: control it, get alerts and switch your amplifier on automatically.</p></div>
+</div></div></section>
+
+<style>
+.ins{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px 72px;margin-top:36px}
+.ins ol{list-style:none;margin:0;padding:0;counter-reset:n}.ins li{counter-increment:n;position:relative;padding:0 0 26px 62px}
+.ins li::before{content:counter(n);position:absolute;left:0;top:-2px;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--ambra);font:500 20px/40px Jost,sans-serif;text-align:center;z-index:1}
+.ins li:not(:last-child)::after{content:"";position:absolute;left:19px;top:20px;bottom:0;width:2px;background:#24140d55}.ins code{font-size:15px;background:#e7d3b3;padding:1px 6px;border-radius:4px;overflow-wrap:anywhere}
+.box{background:var(--ink);color:var(--carta);border-radius:8px;padding:28px;align-self:start}.box ul{margin:16px 0 0;padding:0;list-style:none}.box li{padding:11px 0!important;border-top:1px solid #6b4a33}.box li::before,.box li::after{display:none}
+.box .btn{background:var(--ambra);color:var(--ink);width:100%;justify-content:center;margin-top:18px}.warn{margin-top:20px;font-weight:500}@media(max-width:860px){.ins{grid-template-columns:1fr}}
+</style>
+<section class="b carta" id="installa"><div class="in"><h2>Ready in about 20 minutes</h2><p class="lead">No commands, no terminal: write an SD card and finish on your phone. The setup pages are in Italian, so the labels you need are shown below.</p>
+<style>.dl{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}.dl a{display:flex;align-items:center;gap:20px;padding:24px 26px;border-radius:8px;text-decoration:none;background:var(--ambra);color:var(--ink)}.dl a+a{background:var(--ink);color:var(--carta)}.dl a:hover{filter:brightness(1.07)}
+.dl svg{flex:none;width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.dl b{display:block;font:500 24px/1.2 Jost,sans-serif}.dl span span{display:block;font-size:15px;margin-top:3px}.doc{margin-top:16px}.doc a,.doc a+a{background:#ead6b4;color:var(--ink);padding:18px 26px}@media(max-width:700px){.dl{grid-template-columns:1fr}}</style>
+<div class="dl" id="scarica"><a id="dimg" href="https://github.com/dasanter/dnl-audio/releases/latest"><svg viewBox="0 0 48 48"><path d="M12 5h17l8 8v30H12zM18 5v9M23 5v9M28 5v9M24.500 22v13M18.500 29.500l6 6 6-6"/></svg><span><b>Download the software</b><span>For the Raspberry Pi, to write to the SD card</span><span data-v></span></span></a>
+<a id="dapk" href="https://github.com/dasanter/dnl-audio/releases/latest"><svg viewBox="0 0 48 48"><rect x="13" y="4" width="22" height="40" rx="4"/><path d="M24 13v14M18 21.500l6 6 6-6M21 38h6"/></svg><span><b>Download the Android app</b><span>APK file to open on your phone. Not needed on iPhone</span><span data-v></span></span></a></div>
+<div class="dl doc"><a href="manuali/DNL-Audio_Manuale_utente.pdf"><svg viewBox="0 0 48 48"><path d="M11 5h18l8 8v30H11zM29 5v8h8M17 22h14M17 28h14M17 34h9"/></svg><span><b>User manual</b><span>Setup, use and common problems. PDF in Italian, 12 pages</span></span></a><a href="manuali/DNL-Audio_Caratteristiche.pdf"><svg viewBox="0 0 48 48"><path d="M11 5h18l8 8v30H11zM29 5v8h8M17 22h14M17 28h14M17 34h9"/></svg><span><b>Features</b><span>All functions and requirements. PDF in Italian, 5 pages</span></span></a></div>
+<p class="nota" style="color:inherit;margin-top:14px">All files and release notes (in Italian) are on the <a href="https://github.com/dasanter/dnl-audio/releases">releases page</a>.</p>
+<div class="ins"><div><ol>
+<li><h3>Download the software</h3><p>This is the SD card image, the file <code>DNL-Audio-….img.xz</code>. Don't unzip it.</p></li>
+<li><h3>Write it to the card</h3><p>Use Raspberry Pi Imager, choose the custom image and leave verification on. Everything on the card is erased.</p></li>
+<li><h3>Power on the Raspberry Pi</h3><p>Connect the display first, if you have one, then wait 2-3 minutes.</p></li>
+<li><h3>Connect your phone</h3><p>Join the Wi-Fi network <code>DNL-Audio-Setup</code> and the page opens by itself. If it doesn't, go to <code>http://10.42.0.1</code></p></li>
+<li><h3>Choose name, DAC and Wi-Fi</h3><p>Tick “Ho letto e accetto la licenza” to accept the licence, then press “Installa DNL-Audio”.</p></li>
+<li><h3>Return to your home Wi-Fi</h3><p>Open <code>http://dsaudio.local</code> and press “Continua” (Continue).</p></li></ol>
+<p class="warn">The player restarts twice by itself. Don't switch it off while the app says “Installazione in corso” (installation in progress).</p><p style="margin-top:12px">If a display is connected, it shows instructions and progress. If a step fails, the player tries again by itself; if it stops, read the reason and press “Riprova” (Retry).</p></div>
+<div class="box"><h3>What you need</h3><ul><li>Raspberry Pi 4. The image is also prepared for Pi 5 and 3B+, not tested yet</li><li>The official Raspberry Pi power supply</li><li>A branded SD card, at least 16 GB</li><li>A DAC, USB or fitted on the Raspberry Pi</li><li>Internet access during setup</li></ul>
+<p class="nota" style="margin-top:18px">Signed updates install from the settings, and you can go back to the previous version. Every night the player can save an encrypted backup to a NAS, USB stick or SSD.</p></div></div></div></section>
+
+<style>.sos{display:grid;grid-template-columns:1fr 1fr;gap:40px 80px}.sos .btn[aria-disabled]{opacity:.62;cursor:default;filter:none}footer{background:#160b06;padding:30px max(5vw,18px);font-size:15px;color:var(--muted)}footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}footer a{display:inline-block;padding:6px 0;margin-right:20px}@media(max-width:760px){.sos{grid-template-columns:1fr}}</style>
+<section class="b ambra" id="sostieni"><div class="in sos">
+<div><h2>Enjoying it? Buy me a coffee</h2><p class="lead">DNL-Audio is a project by Daniele Santerini. A contribution helps keep it going and is optional: you get the complete software either way.</p>
+<div class="btns"><a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=BFU7475XK2QLA">Support with PayPal</a><a class="btn l" href="https://github.com/dasanter/dnl-audio/issues">Report a problem</a></div></div>
+<div><h2>Free at home</h2><p class="lead">Private use is free. Commercial use, including in public venues, requires the author's permission. The software comes without any warranty.</p><p style="margin-top:14px">The licence does not cover music rights or streaming subscriptions. Use DNL-Audio on your home network only, and don't expose it to the internet.</p>
+<div class="btns"><a class="btn l" href="https://github.com/dasanter/dnl-audio/blob/main/LICENSE.md">Read the licence</a></div></div></div></section></main>
+<footer><div class="in"><span>© 2026 Daniele Santerini. PolyForm Noncommercial 1.0.0 licence</span><span><a href="https://github.com/dasanter/dnl-audio">GitHub</a><a href="https://github.com/dasanter/dnl-audio/blob/main/LICENZE-TERZI.md">Third-party software</a></span></div>
+<div class="in" style="margin-top:10px;font-size:13px">Spotify, AirPlay, Raspberry Pi and the other names mentioned are trademarks of their respective owners. DNL-Audio is an independent project.</div></footer>
+<script>{
+// Pulsanti di download: cercano da soli l'ultima versione che contiene il file.
+// Se GitHub non risponde, restano i collegamenti alla pagina dell'ultima versione.
+fetch('https://api.github.com/repos/dasanter/dnl-audio/releases?per_page=20').then(r=>r.ok?r.json():[]).then(v=>{
+v=v.filter(x=>!x.draft&&!x.prerelease);
+for(const[id,fine]of[['dimg','.img.xz'],['dapk','.apk']])for(const x of v){const f=x.assets.find(a=>a.name.endsWith(fine));if(!f)continue;
+const a=document.getElementById(id);a.href=f.browser_download_url;const mb=f.size/1048576;
+a.querySelector('[data-v]').textContent='Version '+x.tag_name.replace(/^v/,'')+', '+(mb>=1000?(mb/1024).toFixed(1)+' GB':mb<10?mb.toFixed(1)+' MB':Math.round(mb)+' MB');break}
+}).catch(()=>{});
+const g=document.getElementById('gal'),fs=[...g.children];
+const go=d=>{const c=g.scrollLeft+g.clientWidth/2;let i=0,m=1e9;fs.forEach((f,j)=>{const q=Math.abs(f.offsetLeft-g.offsetLeft+f.offsetWidth/2-c);if(q<m){m=q;i=j}});const f=fs[(i+d+fs.length)%fs.length];g.scrollTo({left:f.offsetLeft-g.offsetLeft+f.offsetWidth/2-g.clientWidth/2,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+gp.onclick=()=>go(-1);gn.onclick=()=>go(1);g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(e.key==='ArrowLeft'?-1:1)}});
+const ls=[...document.querySelectorAll('.sel a')],ss=ls.map(a=>document.querySelector(a.getAttribute('href')));
+const mark=()=>{let n=-1;ss.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)n=i});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)n=ss.length-1;ls.forEach((a,i)=>a.classList.toggle('on',i===n))};
+addEventListener('scroll',mark,{passive:true});mark();
+}</script></body></html>
