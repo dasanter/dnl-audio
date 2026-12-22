@@ -8,8 +8,10 @@ Trasforma un Raspberry Pi in un lettore musicale di rete: si comanda dal telefon
 
 - Musica da **NAS** (SMB e NFS), **dischi USB** e **CD audio**, con copertine e titoli cercati da internet
 - **Spotify Connect**, **AirPlay**, **Bluetooth** e **UPnP**
-- **Equalizzatore**, crossfeed e filtri FIR; con l'equalizzatore spento il segnale resta bit-perfect
-- DAC **USB** o montato sul Raspberry (HiFiBerry, InnoMaker, Allo, IQaudio, JustBoom)
+- **Web radio** dall'archivio libero Radio Browser, con preferite, logo e brano in onda
+- **Ricerca unica** su libreria, Spotify, Tidal, Qobuz e radio
+- **Equalizzatore**, crossfeed e filtri FIR; con l'equalizzatore spento il segnale resta bit-perfect, e il **percorso del segnale** mostra cosa arriva davvero al DAC
+- DAC **USB** o montato sul Raspberry (HiFiBerry, InnoMaker, Allo, IQaudio, JustBoom), con attesa all'avvio per i DAC lenti a svegliarsi
 - **Monitor 7"** facoltativo, con VU meter, analizzatore di spettro e standby
 - App **Android** e collegamento a **Home Assistant**
 - Aggiornamenti dalle impostazioni, con possibilità di tornare alla versione precedente

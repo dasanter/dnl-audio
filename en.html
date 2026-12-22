@@ -53,7 +53,7 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;heigh
 </style>
 <main id="inizio"><section class="hero">
 <div class="ht"><div class="in"><h1>Turn a Raspberry Pi into the player for your hi-fi</h1>
-<div><p>DNL-Audio plays the music on your NAS, your CDs and your streaming. Control it from your phone, your PC or a 7-inch touchscreen.</p>
+<div><p>DNL-Audio plays the music on your NAS, your CDs, web radio and your streaming. Control it from your phone, your PC or a 7-inch touchscreen.</p>
 <div class="btns"><a class="btn" href="#scarica">Download</a><a class="btn l" href="#installa">How to install</a></div></div></div></div>
 <div class="stage"><div class="f"><b class="pie" style="left:6%"></b><b class="pie" style="right:6%"></b><div class="fp">
 <i class="vite" style="left:1.6%;top:8%"></i><i class="vite" style="right:1.6%;top:8%"></i><i class="vite" style="left:1.6%;bottom:8%"></i><i class="vite" style="right:1.6%;bottom:8%"></i>
@@ -80,8 +80,10 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;heigh
 <div><h3>Spotify Connect</h3><p>Pick DNL-Audio in the Spotify app. With a Premium account you can also search and control playback from the player.</p></div>
 <div><h3>AirPlay and UPnP</h3><p>iPhone, iPad, Mac and UPnP apps stream straight to your system.</p></div>
 <div><h3>Bluetooth</h3><p>Guests connect as they would to a speaker, with no codes.</p></div>
+<div><h3>Web radio</h3><p>Stations from all over the world from the free Radio Browser directory, with logo and current song. Save your favourites with the heart.</p></div>
+<div><h3>Search everywhere</h3><p>One search across the library, Spotify, Tidal, Qobuz and radio, with results grouped by source.</p></div>
 </div>
-<div class="via"><div><b>Source</b><span>NAS, CD, USB, streaming</span></div><div><b>DNL-Audio</b><span>on the Raspberry Pi</span></div><div style="background:#4a2b18"><b>DAC</b><span>USB or fitted on the Raspberry Pi</span></div><div style="background:#4a2b18"><b>Amplifier</b><span>yours, with your speakers</span></div></div>
+<div class="via"><div><b>Source</b><span>NAS, CD, USB, radio, streaming</span></div><div><b>DNL-Audio</b><span>on the Raspberry Pi</span></div><div style="background:#4a2b18"><b>DAC</b><span>USB or fitted on the Raspberry Pi</span></div><div style="background:#4a2b18"><b>Amplifier</b><span>yours, with your speakers</span></div></div>
 </div></section>
 
 <style>
@@ -92,8 +94,10 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;heigh
 @media(max-width:860px){.due{grid-template-columns:1fr}.due .tel{max-width:300px;margin:auto}}@media(max-width:520px){.fx{grid-template-columns:1fr}}
 </style>
 <section class="b" id="suono"><div class="in due"><div><h2>Bit-perfect until you say otherwise</h2>
-<p class="lead">With the equaliser off, files from your NAS reach the DAC untouched. Turn it on and you see the curve as you shape it, while the level drops just enough to avoid clipping.</p>
+<p class="lead">With the equaliser off, files from your NAS reach the DAC untouched, and a green badge confirms it. Turn it on and you see the curve as you shape it, while the level drops just enough to avoid clipping.</p>
 <div class="fx">
+<div><h3>Signal path</h3><p>From file to DAC: see every processing step and the format the DAC really receives.</p></div>
+<div><h3>Slow DACs</h3><p>A short wait at zero volume on start, for DACs that cut the first notes.</p></div>
 <div><h3>Equaliser</h3><p>10-band graphic, parametric and ready-made profiles.</p></div>
 <div><h3>Room correction</h3><p>Import filters made with REW, including FIR filters.</p></div>
 <div><h3>Crossfeed</h3><p>Three levels, for more natural headphone listening.</p></div>
@@ -138,7 +142,7 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;heigh
 .dl svg{flex:none;width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.dl b{display:block;font:500 24px/1.2 Jost,sans-serif}.dl span span{display:block;font-size:15px;margin-top:3px}.doc{margin-top:16px}.doc a,.doc a+a{background:#ead6b4;color:var(--ink);padding:18px 26px}@media(max-width:700px){.dl{grid-template-columns:1fr}}</style>
 <div class="dl" id="scarica"><a id="dimg" href="https://github.com/dasanter/dnl-audio/releases/latest"><svg viewBox="0 0 48 48"><path d="M12 5h17l8 8v30H12zM18 5v9M23 5v9M28 5v9M24.500 22v13M18.500 29.500l6 6 6-6"/></svg><span><b>Download the software</b><span>For the Raspberry Pi, to write to the SD card</span><span data-v></span></span></a>
 <a id="dapk" href="https://github.com/dasanter/dnl-audio/releases/latest"><svg viewBox="0 0 48 48"><rect x="13" y="4" width="22" height="40" rx="4"/><path d="M24 13v14M18 21.500l6 6 6-6M21 38h6"/></svg><span><b>Download the Android app</b><span>APK file to open on your phone. Not needed on iPhone</span><span data-v></span></span></a></div>
-<div class="dl doc"><a href="manuali/DNL-Audio_Manuale_utente.pdf"><svg viewBox="0 0 48 48"><path d="M11 5h18l8 8v30H11zM29 5v8h8M17 22h14M17 28h14M17 34h9"/></svg><span><b>User manual</b><span>Setup, use and common problems. PDF in Italian, 12 pages</span></span></a><a href="manuali/DNL-Audio_Caratteristiche.pdf"><svg viewBox="0 0 48 48"><path d="M11 5h18l8 8v30H11zM29 5v8h8M17 22h14M17 28h14M17 34h9"/></svg><span><b>Features</b><span>All functions and requirements. PDF in Italian, 5 pages</span></span></a></div>
+<div class="dl doc"><a href="manuali/DNL-Audio_Manuale_utente.pdf"><svg viewBox="0 0 48 48"><path d="M11 5h18l8 8v30H11zM29 5v8h8M17 22h14M17 28h14M17 34h9"/></svg><span><b>User manual</b><span>Setup, use and common problems. PDF in Italian, 14 pages</span></span></a><a href="manuali/DNL-Audio_Caratteristiche.pdf"><svg viewBox="0 0 48 48"><path d="M11 5h18l8 8v30H11zM29 5v8h8M17 22h14M17 28h14M17 34h9"/></svg><span><b>Features</b><span>All functions and requirements. PDF in Italian, 5 pages</span></span></a></div>
 <p class="nota" style="color:inherit;margin-top:14px">All files and release notes are on the <a href="https://github.com/dasanter/dnl-audio/releases">releases page</a>.</p>
 <div class="ins"><div><ol>
 <li><h3>Download the software</h3><p>This is the SD card image, the file <code>DNL-Audio-….img.xz</code>. Don't unzip it.</p></li>

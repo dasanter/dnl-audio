@@ -29,6 +29,9 @@ Il testo completo dei pacchetti di sistema è sul lettore in `/usr/share/doc/<pa
 I pacchetti Debian si scaricano con `apt-get source <pacchetto>` o da https://sources.debian.org; quelli di Raspberry Pi OS da
 https://archive.raspberrypi.com/debian; gli altri agli indirizzi qui sopra.
 
+## Servizi
+- Elenco delle web radio: Radio Browser (https://www.radio-browser.info), dati liberi curati dagli ascoltatori. I flussi e i loghi appartengono alle rispettive radio.
+
 ## Marchi
 Spotify, Tidal, Qobuz, Roon, AirPlay e gli altri nomi appartengono ai rispettivi proprietari. DNL-Audio non è un prodotto
 di queste aziende né è approvato da loro. La licenza di DNL-Audio, anche commerciale, non comprende i diritti sulla musica
