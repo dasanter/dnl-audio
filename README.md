@@ -10,6 +10,8 @@ Trasforma un Raspberry Pi in un lettore musicale di rete: si comanda dal telefon
 - **Spotify Connect**, **AirPlay**, **Bluetooth** e **UPnP**
 - **Web radio** dall'archivio libero Radio Browser, con preferite, logo e brano in onda
 - **Ricerca unica** su libreria, Spotify, Tidal, Qobuz e radio
+- **Riproduci dopo**: i brani scelti durante l'ascolto suonano subito dopo quello in corso, nell'ordine di scelta
+- **Standby** dall'app, dal monitor o dal pulsante fisico: musica ferma, schermo spento, DAC libero (pulsante tenuto 2 secondi = spegnimento sicuro)
 - **Equalizzatore**, crossfeed e filtri FIR; con l'equalizzatore spento il segnale resta bit-perfect, e il **percorso del segnale** mostra cosa arriva davvero al DAC
 - DAC **USB** o montato sul Raspberry (HiFiBerry, InnoMaker, Allo, IQaudio, JustBoom), con attesa all'avvio per i DAC lenti a svegliarsi
 - **Monitor 7"** facoltativo, con VU meter, analizzatore di spettro e standby
